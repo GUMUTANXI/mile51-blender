@@ -1,0 +1,8 @@
+﻿asset,location,origin,basis,credit,dependency
+橘色双壳、纵向凸筋、铰链与两对吸扣、双节铝管、弹性提把、四组双轮及轴承、内衬、束带与拉链袋,01_project/MILE51.blend,PivotAtelier / AI-assisted original geometry,Modeled for this study,No added creator credit requested,Native geometry
+拉杆分节伸缩、四组双轮直行、前轮分别对齐圆弧、箱盖打开与合拢、摄影机跟移环绕,01_project and 03_cache/SH01,Original motion and controller data,Created for this study,No added creator credit requested,Native Blender
+"Materials, lighting, environment",01_project,Locally constructed shader nodes and lights,Created for this study,No added creator credit requested,No external textures or HDRIs
+"Render, video, preview","04_render, 07_output, 08_preview",Local Cycles renders and FFmpeg encoding,Generated from this study,No added creator credit requested,"No external audio, stock or footage"
+Preview labels,08_preview/SH01_Contact.png and SH01_Same_Frame.png,DejaVu Sans and DejaVu Sans Bold,"Bitstream Vera license, DejaVu changes in public domain",See DejaVu_notice.txt,"Raster output only, no font redistributed"
+Bfont Regular,01_project and 03_cache,Blender built-in font,"Built-in text objects, see Blender licensing FAQ",No external font file supplied,Blender 4.3.2
+Inspection labels,08_preview/Wheels.png,"Noto Sans CJK SC and DejaVu Sans, Regular and Bold","SIL OFL 1.1 and Bitstream Vera license, respectively",See NotoCJK_notice.txt and DejaVu_notice.txt,Rendered text only

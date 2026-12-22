@@ -1,0 +1,16 @@
+{
+  "source": "MILE51.blend",
+  "baked": "MILE51_Baked.blend",
+  "simulations": [],
+  "type": "Baked animation controller F-curves, local transform keys at every integer frame; no dynamics solver",
+  "space": "location in Blender units, XYZ Euler angles in radians, scale local",
+  "frames": 240,
+  "fps": 24,
+  "controllers": 14,
+  "sampled_transforms": 3360,
+  "compared_world_matrices": 83760,
+  "max_abs_matrix_error": 0.0,
+  "largest_error_at": null,
+  "baked_copy_reopened": true,
+  "max_abs_roundtrip_csv_component_error": 5.000000058430487e-08
+}

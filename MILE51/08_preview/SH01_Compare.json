@@ -1,0 +1,20 @@
+{
+  "frame": 120,
+  "width": 1280,
+  "height": 720,
+  "channels": "RGB",
+  "bits_per_channel": 16,
+  "source_blend_sha256": "da6622af325d457b5acfe3ef3e42740d2a932805135d876eeec27f129a69ceb4",
+  "reopened_in_new_folder": true,
+  "autoexec": false,
+  "render_engine": "Cycles CPU",
+  "original_file": "04_render/SH01/SH01_0120.png",
+  "comparison_space": "decoded raw interleaved RGB48LE, PNG metadata excluded",
+  "original_decoded_sha256": "db9c7f872efeb027e79474a4b7e6d98b40abe6e64ae45af5f558a9d5229ad9a5",
+  "rerender_decoded_sha256": "db9c7f872efeb027e79474a4b7e6d98b40abe6e64ae45af5f558a9d5229ad9a5",
+  "pixels_identical": true,
+  "max_abs_channel_difference": 0,
+  "mean_abs_channel_difference": 0.0,
+  "changed_channels": 0,
+  "channels_checked": 2764800
+}

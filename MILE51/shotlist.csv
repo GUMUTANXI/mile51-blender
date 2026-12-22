@@ -1,0 +1,2 @@
+﻿shot,description,scene,camera,lens_mm,frame_in,frame_out_inclusive,fps,seconds,width,height,color,samples,source,sequence,output,audio,external_post
+SH01,双节拉杆升起，八只轮子带动橘色箱体沿站台标线向前滑行。停稳后收杆，前轮分别转向，前盖绕竖轴打开 137°，显露登机牌收纳袋和十字压带，再缓缓合箱。,MILE 51 • Platform 8,CAM • hero,50.0,1,240,24,10,1280,720,AgX sRGB,5,01_project/MILE51.blend,04_render/SH01/SH01_%04d.png,07_output/MILE51.mp4,None,None

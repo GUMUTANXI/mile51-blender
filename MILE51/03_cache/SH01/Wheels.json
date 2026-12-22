@@ -1,0 +1,26 @@
+{
+  "frames": 240,
+  "wheel_groups": 4,
+  "measurements": 960,
+  "unit_mm_per_blender_unit": 100.00000149011612,
+  "max_grip_lift_mm": 234.80000845789917,
+  "straight_mm": 394.0000115931035,
+  "open_deg": 137.00000426626235,
+  "tire_radii_mm": [
+    22.100003092221968,
+    22.100003092221968,
+    22.100003092221968,
+    22.100003092221968
+  ],
+  "cover_orbit_radii_mm": [
+    66.07889706676787,
+    284.4557359819753
+  ],
+  "cover_arcs_mm": [
+    158.0013267467647,
+    680.1624373431433
+  ],
+  "max_axle_alignment_vector_error": 3.47551816394645e-07,
+  "max_abs_gap_mm": 2.679459802327311e-06,
+  "max_abs_rolling_error_mm": 6.687293932827743e-05
+}
